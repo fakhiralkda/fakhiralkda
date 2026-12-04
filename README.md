@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"You are what you believe yourself to be."</i>
+<i>"Having an open mind is one of the most important qualities we can possess. Once our minds close, we stop evolving."</i>
 <br>
-<b>- Paulo Coelho</b>
+<b>- Yanni</b>
 </blockquote>
 </p>
 
