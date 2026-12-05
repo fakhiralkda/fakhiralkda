@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"Freedom lies in being bold."</i>
+<i>"You can't have anything worthwhile without difficulties."</i>
 <br>
-<b>- Robert Frost</b>
+<b>- Harry S. Truman</b>
 </blockquote>
 </p>
 
