@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"Having an open mind is one of the most important qualities we can possess. Once our minds close, we stop evolving."</i>
+<i>"Freedom lies in being bold."</i>
 <br>
-<b>- Yanni</b>
+<b>- Robert Frost</b>
 </blockquote>
 </p>
 
