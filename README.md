@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"Never buy a thing you do not want, because it is cheap, it will be dear to you."</i>
+<i>"Never trust he who trusts everyone."</i>
 <br>
-<b>- Thomas Jefferson</b>
+<b>- Carlos Ruiz Zafon</b>
 </blockquote>
 </p>
 
