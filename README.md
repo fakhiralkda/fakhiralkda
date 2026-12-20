@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"It is what we make out of what we have, not what we are given, that separates one person from another."</i>
+<i>"You can't go forward and backwards at the same time."</i>
 <br>
-<b>- Nelson Mandela</b>
+<b>- Steve Harvey</b>
 </blockquote>
 </p>
 
