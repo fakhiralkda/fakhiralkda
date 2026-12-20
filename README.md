@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"In all chaos there is a cosmos, in all disorder a secret order."</i>
+<i>"Life is a journey, not a destination."</i>
 <br>
-<b>- Carl Jung</b>
+<b>- Dan Millman</b>
 </blockquote>
 </p>
 
