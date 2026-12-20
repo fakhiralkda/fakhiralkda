@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"I can't change the direction of the wind, but I can adjust my sails to always reach my destination."</i>
+<i>"Work joyfully and peacefully, knowing that right thoughts and right efforts inevitably bring about right results."</i>
 <br>
-<b>- Colin R. Davis</b>
+<b>- James Allen</b>
 </blockquote>
 </p>
 
