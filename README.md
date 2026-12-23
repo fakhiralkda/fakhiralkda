@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"Getting over a painful experience is much like crossing monkey bars. You have to let go at some point in order to move forward."</i>
+<i>"Just trust that everything is unfolding the way it is supposed to. Don't resist... Great things are waiting for you around the corner."</i>
 <br>
-<b>- Unknown</b>
+<b>- Sonia Ricotti</b>
 </blockquote>
 </p>
 
