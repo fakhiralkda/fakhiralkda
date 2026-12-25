@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"If you want peace, accept. If you want suffering, expect."</i>
+<i>"A person is only by the thoughts that he chooses."</i>
 <br>
-<b>- Maxime Lagace</b>
+<b>- James Allen</b>
 </blockquote>
 </p>
 
