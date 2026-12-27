@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"A diamond is a piece of charcoal that handled stress exceptionally well."</i>
+<i>"There is a big difference between being centered and being self-centered."</i>
 <br>
-<b>- Unknown</b>
+<b>- Lolly Daskal</b>
 </blockquote>
 </p>
 
