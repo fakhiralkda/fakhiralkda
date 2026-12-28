@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"Maybe you are searching among the branches, for what only appears in the roots."</i>
+<i>"Remember that this moment is not your life, it's just a moment in your life. Focus on what is in front of you, right now."</i>
 <br>
-<b>- Rumi</b>
+<b>- Ryan Holiday</b>
 </blockquote>
 </p>
 
