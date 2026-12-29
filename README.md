@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"Life has no limitations except the ones you make."</i>
+<i>"Make no small plans for they have no power to stir the soul."</i>
 <br>
-<b>- Les Brown</b>
+<b>- Niccolo Machiavelli</b>
 </blockquote>
 </p>
 
