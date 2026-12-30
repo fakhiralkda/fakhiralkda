@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"Make no small plans for they have no power to stir the soul."</i>
+<i>"Our stories may be singular, but our destination is shared."</i>
 <br>
-<b>- Niccolo Machiavelli</b>
+<b>- Barack Obama</b>
 </blockquote>
 </p>
 
