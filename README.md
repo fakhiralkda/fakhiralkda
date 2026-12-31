@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"It is important to fight and fight again, and keep fighting, for only then can evil be kept at bay though never quite eradicated."</i>
+<i>"Muddy water is best cleared by leaving it alone."</i>
 <br>
-<b>- Albus Dumbledore</b>
+<b>- Alan Watts</b>
 </blockquote>
 </p>
 
