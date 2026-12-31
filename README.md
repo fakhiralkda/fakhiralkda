@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"A man, as a general rule, owes very little to what he is born with - a man is what he makes of himself."</i>
+<i>"Heart is what separates the good from the great."</i>
 <br>
-<b>- Alexander Graham Bell</b>
+<b>- Michael Jordan</b>
 </blockquote>
 </p>
 
