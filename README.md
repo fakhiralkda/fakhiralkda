@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"Definitions belong to the definers, not the defined."</i>
+<i>"In order to be irreplaceable one must always be different."</i>
 <br>
-<b>- Toni Morrison</b>
+<b>- Coco Chanel</b>
 </blockquote>
 </p>
 
