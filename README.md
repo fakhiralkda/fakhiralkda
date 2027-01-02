@@ -8,9 +8,9 @@
 <h3 align="center">Quote of The Day</h3>
 <p align="center">
 <blockquote>
-<i>"It is better to disappoint people with the truth than to appease them with a lie."</i>
+<i>"In order to carry a positive action, we must develop here a positive vision."</i>
 <br>
-<b>- Simon Sinek</b>
+<b>- Dalai Lama</b>
 </blockquote>
 </p>
 
